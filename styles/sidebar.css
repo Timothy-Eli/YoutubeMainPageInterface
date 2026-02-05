@@ -1,0 +1,34 @@
+.sidebar{
+    position: fixed;
+    left: 0;
+    bottom: 0;
+    top: 55px;
+    background-color: white;
+    width: 72px;
+    z-index: 200;
+    padding-top: 5px;
+}
+.sidebar-link{
+    height: 74px;
+    margin-bottom: 1px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    /* This will align the items on the page to vertically */
+    flex-direction: column;
+    cursor: pointer;
+}
+.sidebar-link:hover{
+    background-color: rgb(207, 199, 199);
+}
+/* This is only going to target all the images in the sidebar link not all of them on the entire page */
+.sidebar-link img {
+    height: 24px;
+    margin-bottom: 4px;
+}
+/* This will only target the div in the sidebar link not all the div in the page */
+.sidebar-link div {
+    font-family: Roboto, Arial;
+    font-size: 10px;
+    
+}
